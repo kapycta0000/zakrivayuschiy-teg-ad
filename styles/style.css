@@ -48,6 +48,7 @@ main {
   padding: 4px 10px;
 }
 .card__media {
+  overflow: hidden;
   position: relative;
   border-block: 2px solid;
 }
@@ -98,9 +99,7 @@ main {
 .filter-7 {
   filter: contrast(1.25) hue-rotate(235deg) saturate(0.6);
 }
-.card__media {
-  overflow: hidden;
-}
+
 .card__body {
   display: grid;
   gap: 25px;
@@ -218,3 +217,4 @@ dialog .button {
     padding-inline: 40px;
   }
 }
+
